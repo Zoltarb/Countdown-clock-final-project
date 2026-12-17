@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas Countdown</title>
+    <link href="styles.css" rel="stylesheet" />
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main>
+        <section class="countdown-section" aria-label="Christmas countdown">
+            <p class="current-date-time">
+                <time id="current-date-time"></time>
+            </p>
+            <div class="countdown" aria-live="off">
+                <div class="countdown-unit">
+                    <span id="christmas-days">--</span>
+                    <span>Days</span>
+                </div>
+                <div class="countdown-unit">
+                    <span id="christmas-hours">--</span>
+                    <span>Hours</span>
+                </div>
+                <div class="countdown-unit">
+                    <span id="christmas-minutes">--</span>
+                    <span>Minutes</span>
+                </div>
+                <div class="countdown-unit">
+                    <span id="christmas-seconds">--</span>
+                    <span>Seconds</span>
+                </div>
+            </div>
+
+            <p class="countdown-caption" id="christmas-caption">Until Christmas</p>
+            <hr class="countdown-divider">
+        </section>
+
+        <section class="tradition-sections" aria-label="Christmas activities and traditions">
+            <article class="tradition-panel">
+                <img
+                    class="tradition-image santa-image"
+                    src="./imgs/images.jpg"
+                    alt="Santa and his reindeer flying over snowy rooftops"
+                >
+                <h2>Christmas Eve and Christmas Day</h2>
+                <p>
+                    Celebrate the magic of Christmas Eve and the joy of Christmas Day with our special traditions and activities.
+                    spend time with family and friends, exchange gifts, and more. Whether you're attending a midnight mass, singing carols, or simply relaxing by the fireplace, these days are filled with warmth and happiness. play games like secret santa, watch classic holiday movies, and enjoy festive treats. Make the most of this special time of year by creating lasting memories with your loved ones.
+                </p>
+                <p class="countdown-caption" id="eve-caption">Until Christmas Eve</p>
+                <div class="countdown countdown-small" aria-live="off">
+                    <div class="countdown-unit">
+                        <span id="eve-days">--</span>
+                        <span>Days</span>
+                    </div>
+                    <div class="countdown-unit">
+                        <span id="eve-hours">--</span>
+                        <span>Hours</span>
+                    </div>
+                    <div class="countdown-unit">
+                        <span id="eve-minutes">--</span>
+                        <span>Minutes</span>
+                    </div>
+                    <div class="countdown-unit">
+                        <span id="eve-seconds">--</span>
+                        <span>Seconds</span>
+                    </div>
+                </div>
+                
+            </article>
+
+            <article class="tradition-panel">
+                <img
+                    class="tradition-image"
+                    src="./imgs/download.webp"
+                    alt="A festive Christmas dinner table"
+                >
+                <h2>Christmas Food and Traditions</h2>
+                <p>
+                    Indulge in delicious holiday treats and explore the rich traditions that make Christmas so special. From classic dishes like roast turkey and stuffing to festive desserts like eggnog and fruitcake, there's something for everyone to enjoy. Learn about the history behind these beloved customs and create your own family traditions for years to come.
+                </p>
+            </article>
+        </section>
+    </main>
+</body>
+</html>
